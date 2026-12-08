@@ -1,8 +1,8 @@
-# 🚀 Meu Portfólio Pessoal
+#  Meu Portfólio Pessoal
 
 Bem-vindo ao repositório do meu portfólio! Este projeto foi desenvolvido para centralizar meus projetos, habilidades e experiências na área de tecnologia, servindo como meu cartão de visitas digital.
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 Este projeto foi construído utilizando as seguintes ferramentas:
 
@@ -11,7 +11,7 @@ Este projeto foi construído utilizando as seguintes ferramentas:
 * **JavaScript** - Interatividade e funções dinâmicas.
 * **Git & GitHub** - Controle de versão e hospedagem.
 
-## 📱 Funcionalidades
+## Funcionalidades
 
 - [x] Design Responsivo (se adapta a celulares, tablets e desktops).
 - [x] Seção "Sobre Mim".
@@ -19,14 +19,14 @@ Este projeto foi construído utilizando as seguintes ferramentas:
 - [x] Lista de Habilidades (Tech Stack).
 - [x] Formulário ou links de Contato.
 
-## 🎨 Demonstração
+## Demonstração
 
 Você pode visualizar o projeto online através do link abaixo:
-👉 https://jotap.vercel.app/
+ https://jotap.vercel.app/
 
 ---
 
-## 🚀 Como rodar o projeto localmente
+## Como rodar o projeto localmente
 
 Se desejar baixar e testar o projeto na sua máquina:
 
